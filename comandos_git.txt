@@ -2,3 +2,4 @@ git init . -> crua um repo git na página atual
 git status -> mostra o status do trabalho (de cada arquivo)
 git add nome_carquivo -> adiciona arquivo para ser comitado
 git commit -m "msg" -> faz commit do que estava para ser comitado
+git log -> mostra todos os histórico de commit
