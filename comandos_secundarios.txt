@@ -1,0 +1,1 @@
+Esse arquivos contém comandos secundários para git
