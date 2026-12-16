@@ -17,8 +17,6 @@ Repositório de estudos do curso de **Git & GitHub**, onde aprendo a versionar c
 - [ ] Integração com o Visual Studio Code
 - [ ] Fluxo de trabalho com **GitFlow**
 
-> Marque com `[x]` os tópicos que você já concluiu.
-
 ---
 
 ## 🛠️ Ferramentas utilizadas
